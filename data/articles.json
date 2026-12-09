@@ -1,11 +1,63 @@
 {
   "meta": {
-    "last_updated": "2026-12-08T16:44:53.730845+00:00",
+    "last_updated": "2026-12-09T18:58:33.578839+00:00",
     "source_count": 10,
     "article_count": 251,
     "note": "Stories are sourced from Google News RSS search results. Automated tags and clinical mappings are indicative and should be reviewed before strategic use."
   },
   "articles": [
+    {
+      "id": "2b5e91ba80026d0625eab70d1aff9bf6a3172428",
+      "title": "Aera Technology Named to the 2027 ProcureTech100 for Decision Intelligence - Business Wire",
+      "summary": "Aera Technology Named to the 2027 ProcureTech100 for Decision Intelligence &nbsp;&nbsp; Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNak84NjdGekxESmtQem50UnpGdWN1Z19rM1ZaNTFzU3V0OTF2aE1oNGpDbmFid1pLTjctZmFYREctOVJxanBNMTI2OTh3VVM5alJCYnhXRGxuOTJfcllJNnZ4UTU2aE1PV3pYb3V5Y2tCRzEyMWl1M0RTQlJ1TzZ5SHdKcWV1cVZfYTNRV0VtZUo0c1h5LVdici1qVGwtSG84YnBVVXhKakhCRWZEV2s2azlCVWNuRDdOUVVpM3VEVEFmSUo0THVvcURJaw?oc=5",
+      "source": "Business Wire",
+      "company": "Aera Technology",
+      "published": "2026-12-09T14:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Decision intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "b3368f2647d033d6fcce892dac40ce08dad75703",
+      "title": "Machine learning beats FMEA-based supply chain risk framework in audited evaluation - Bioengineer.org",
+      "summary": "Machine learning beats FMEA-based supply chain risk framework in audited evaluation &nbsp;&nbsp; Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM25lZ1R2bUJXVDIzMU13NGRKQjlZalQ3VUsxalVLNTZiZFNxS18tZmZZTTVVUE9pUWt5MENMaTFpLTdNZnZONUpNdWRjMzBGMUVFd1VsXzFKV1NtZUpnZk5nb0xYTnNZbS1TVFlxSGI5clZtTWstaGcxU3BvdFpldy1YOUJBUjhYUEhQTk50bUQyWF9CdUZqRWR1d0VwQy1GSWdhWExmc3pKWVlV?oc=5",
+      "source": "Bioengineer.org",
+      "company": "Bioengineer.org",
+      "published": "2026-12-09T00:32:35+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Artificial intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
     {
       "id": "4bbf0ed203c12809daa07a2b9d42b6e1848f6446",
       "title": "Infosys Partners with TITAN Group to Tap €100 Million AI Transformation Opportunity - BigGo Finance",
@@ -39,7 +91,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzlXUHd6OFNULWRXN0hSd2tBT2I1LUdRNnRyWFFiTUIzSXZSVnRuc0RXRENHeHB2VkRMNVBYdUd0U01kUXBBZnZldW5feDMyS2d2YmJPcGFQVTRGRHJUSEZ4M3owNXpZNlpWSmZGT1Uxc1VPQm4xbkJCYXR4eElDc0RkZF9aRHVpREJCTGs4azRvU2pDemplRHdlLWQzX1V5WlZMQy1pMHVKaVlmSTRkUlJhN3RKc1B4Q2gwUlBnVk1rNHBFdVowT0p3?oc=5",
       "source": "citybiz",
       "company": "citybiz",
-      "published": "2026-12-08T15:11:15+00:00",
+      "published": "2026-12-08T15:11:44+00:00",
       "value_streams": [
         "PLAN"
       ],
@@ -166,32 +218,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "7d58a4d833820c10af8515b5d6846f4d9be9a774",
-      "title": "DHL Supply Chain and GXO: Two Paths to the Adaptive Warehouse - Logistics Viewpoints",
-      "summary": "DHL Supply Chain and GXO: Two Paths to the Adaptive Warehouse &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVFoLXBxWEVGcmpIa1NOVVA2QVE4enpQOUpRVVhMZGdPT25GRU4teGMwQ1pDWkZoSmxTay15REJCdGhTTDJWSnJFaUI1Q1JWRF9nLXhpX3UwcE5WbjFKLTBtSUtMdzBqSGJCUGdzVkpFR3VZa3ljZk55ZWdQS1dJcTQ2bWpUVnRMOWZoRVp5aHE0VlBQV1NDYWx3OHd3aWF3RGFGSDNvdw?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "Logistics Viewpoints",
-      "published": "2026-12-04T15:43:31+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "2565b33acb187bc0314b197bb700dddce9c9390e",
       "title": "Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource - Logistics Viewpoints",
       "summary": "Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource &nbsp;&nbsp; Logistics Viewpoints",
@@ -213,6 +239,33 @@
       "use_cases": [
         "Predictive site resupply",
         "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "b5af7f0cb928f408dcefccf537ec8386b96ced0a",
+      "title": "CyBeats Brings Software Supply Chain Intelligence to Agentic AI Tools By Launching SBOM Studio MCP Connector - TradingView",
+      "summary": "CyBeats Brings Software Supply Chain Intelligence to Agentic AI Tools By Launching SBOM Studio MCP Connector &nbsp;&nbsp; TradingView",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdzFXVGNQTlZUOGdyay02MUVtbjhUYzBpTzdDVVQxZHpDMU1Na25QaFpBS1BOdF9lbXdXTzV4dmxrc1lLMHdwd3hWNDBuQWZ6V2tvUS01cDc1NnkzQ3BGbmpxODBZTXRYZlctVGRtWlBha3FRSWdxbDJ5WFdOWnlfbGtzTWk1RnNjSV84R0JKQmhaNG1CTU9YbHVxSGFSRDJETnBwTUlSZjktTkp0Y2RrMTNVT2hlMTFmcVZNRTEzSTBqeUU1N3M1c281bXlsWUswUkVlSEJlTmhrM2Z1ay1uQTdpa2tQWHVnTW1FaWRhVVdQT0tCN3BRV0x0U19MWmM0?oc=5",
+      "source": "TradingView",
+      "company": "TradingView",
+      "published": "2026-12-04T12:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Agentic AI",
+        "Artificial intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -350,33 +403,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "3a835ab7263fb0f93b2c5e0ec90b16dc69c1321c",
-      "title": "Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform - DredgeWire",
-      "summary": "Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform &nbsp;&nbsp; DredgeWire",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1R3QVdqeVd6SXU0TkRIeHhJZFNKX1VKYkNfY3dBcTNuUEpSUWhONGtoczJvWkpWdkZkYW9wWWJjODQ3M2ZBRmRpTHF0WFltYW92dE1KN2lnMDRqVHFGNFNZekVLX2hQSEtYczloSk5reXJRUThibHVCdEZsUmx3NFlTM1VnQzgwTUxVM056X1UwRDBMeDFhQlo5cGhNMU03UDNwV2pn?oc=5",
-      "source": "DredgeWire",
-      "company": "DredgeWire",
-      "published": "2026-12-02T14:01:23+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Agentic AI",
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "9a060e61f062ae343feca66d438b19725da0d970",
       "title": "Top 10: Manufacturing Supply Chain Management Platforms - Manufacturing Digital",
       "summary": "Top 10: Manufacturing Supply Chain Management Platforms &nbsp;&nbsp; Manufacturing Digital",
@@ -477,6 +503,32 @@
       "use_cases": [
         "Predictive site resupply",
         "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "005e0ffd8f4f9b305a41d205de79e62471359857",
+      "title": "Supply Chain Analytics: Types and Benefits (2026) - Shopify",
+      "summary": "Supply Chain Analytics: Types and Benefits (2026) &nbsp;&nbsp; Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pWkNLTGh2QjMwM3VscGxDRHJTXzlwZGZoVEYydzB3UFQ4ckdLZTRpbWs3SHg0YUF3eWxHaFlfalp4TTJsRGsxTWpYSldCcU1GZzMtamwzUlVpOEFMX0luOQ?oc=5",
+      "source": "Shopify",
+      "company": "Shopify",
+      "published": "2026-12-01T08:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Supply chain technology"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -639,33 +691,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "dd760eac41e7c5ddb7acb55314381af5e423f7af",
-      "title": "How Agentic AI is transforming the future of procurement - EY",
-      "summary": "How Agentic AI is transforming the future of procurement &nbsp;&nbsp; EY",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHdlo1cWhzQmxZYjRuZFV2d3JIck5oTVVqcnRCQmlxdWlIZmNDcy1lc3J4WFJDVC1EWkZpbGJhSmpJTHExWGdacVBseFd1Y3BxZlF5UWJKMlhEMy01WWVhYTl1TFJXMVNYUUFfOEhJbVZMNTJBOXBPV3NySjNpSFpoS1cwWlRKUldmM1Vpa2Z1Rm43azQzcA?oc=5",
-      "source": "EY",
-      "company": "EY",
-      "published": "2026-11-26T10:15:55+00:00",
-      "value_streams": [
-        "SOURCE"
-      ],
-      "technologies": [
-        "Agentic AI",
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: supplier resilience, material availability and sourcing decisions. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Supplier and material risk prediction",
-        "Sourcing and capacity optimisation"
-      ],
-      "use_cases": [
-        "Supplier and material risk prediction",
-        "Sourcing and capacity optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "f95e4ffd6e58ef2a25494860b8d29b5dee08ac33",
       "title": "Always-On AI Is Coming to Supply Chains. But Who Owns the Exception? - Logistics Viewpoints",
       "summary": "Always-On AI Is Coming to Supply Chains. But Who Owns the Exception? &nbsp;&nbsp; Logistics Viewpoints",
@@ -767,32 +792,6 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "3714368ba6562376f6bbf9f54a2b7c5b5afc2aef",
-      "title": "DHL Supply Chain and the End of Peak Season: Can Warehouse Robotics Flex Fast Enough? - Logistics Viewpoints",
-      "summary": "DHL Supply Chain and the End of Peak Season: Can Warehouse Robotics Flex Fast Enough? &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3RHQTdEWGhjOVh1WjFQRmwxMW9VbUV3X1FaWndsQkhnWUlVUzZUMUdsVUNiYjUta1FEVl91Y3JuNEFVbV9KeXJENUJDZUdIVTJQNW11cG0zc21MM0Z5eU1ncW5pT041cWtRS3NCVmpTNnpWQTVjSUJRRU9LR25QbEphLWVoOTFpOS1xbk5RZWI1aTU2djNubmphLU9wRmlKc29CazdqNlN4aTZabnhNQk1COHdBVU9zZmFRZktIOVJKNnFCQ2c?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "Logistics Viewpoints",
-      "published": "2026-11-20T08:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -931,33 +930,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "0b6a5c6136221a88b99d0b7733af81b4ff35148d",
-      "title": "AI in Supply Chain Planning: The rise of Agentic AI - SupplyChainBrain",
-      "summary": "AI in Supply Chain Planning: The rise of Agentic AI &nbsp;&nbsp; SupplyChainBrain",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbTF0UVVqSzJvX0dtWHpUMnBNWVkwaFoxcC1FVEw0bzY1RkJsanF5emhlTldHeWJNb3kyRmNvclVyVlpybEJJMzIwZjVPVlZXS1RMRHJpalg5WE04RkRoNzljUUdoUHkzNk5QSkZPaTF4eXZ2Z0FzUjY0b3dPVzdwZDExbnU4V3JoX1hkVTczcmlCTTBmd0NhTkVpeFNiR0tsc1dYQmRLS051X2ItSXlQS0ZZRQ?oc=5",
-      "source": "SupplyChainBrain",
-      "company": "SupplyChainBrain",
-      "published": "2026-11-19T08:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Agentic AI",
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "4fd7c24e4fdf90b6d638eb78c19e1bf1eb2e1a1a",
       "title": "Vendor Insight: Agentic AI Transform Source-to-Pay Platforms - Procurement Magazine",
       "summary": "Vendor Insight: Agentic AI Transform Source-to-Pay Platforms &nbsp;&nbsp; Procurement Magazine",
@@ -980,6 +952,32 @@
       "use_cases": [
         "Supplier and material risk prediction",
         "Sourcing and capacity optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "254a324aa69785b7686833426bca2f3b00ca4be6",
+      "title": "Hybrid Neural Network Achieves High Accuracy in Predicting Supply Chain Disruptions - Bioengineer.org",
+      "summary": "Hybrid Neural Network Achieves High Accuracy in Predicting Supply Chain Disruptions &nbsp;&nbsp; Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWJvWVN1cUMtTWtQbUdvcmN1TEhxVUlHdThJVEp5MmRJbGM3M1dXVmJsZ1pRbFpTSG1Kc1JOSVBFUWxfcks5akxUSlhPODBudkVOdTNJYWdkUWd0YVR0a2gyUUdxMzdpdXRhaUE4N1B2ZGZOMGp5NG1HMVpTX3U0ODdNYm81YkstNkU5MUxOaGtsN1hwVWxuVi12dmFUSzY4YWdSNGFmSnlxX2Nl?oc=5",
+      "source": "Bioengineer.org",
+      "company": "Bioengineer.org",
+      "published": "2026-11-19T08:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Supply chain technology"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -1059,32 +1057,6 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "058e8758dc2693604ad12c36894d83a0b805bfc9",
-      "title": "The Three-Hour Cyberattack: AI Is Turning Supply Chain Security into an Execution Problem - Logistics Viewpoints",
-      "summary": "The Three-Hour Cyberattack: AI Is Turning Supply Chain Security into an Execution Problem &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0NjR29kS05heThsUElXQUJxcWx4WERxVWY3N01jZGI2eDk4bU93LUd6cFFmWVRrX01GeDVxY1B2NGhpazFaTGZ3RC10anJ1dEtsRWNQbjZiYWphUEoyWTBRUklzcUhPOUZzRDgwOW1pdDZCLWllU3Q4MVlXR0ZUdWxHZEpxM183T01OYzdPYVAyUWh1dHdrUTB5Zi1PTlpBLWNvTzNGTnJ2QUFfSHF0MDdyZTNWZmJsNURGVnJPckw1RFl1andRN0ZJZVY?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "Logistics Viewpoints",
-      "published": "2026-11-18T08:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -1194,39 +1166,12 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "d9a75ed59d12be06a433a5995527687605ccfa01",
-      "title": "When AI Agents Lose Focus: What Google’s Research Means for Supply Chain Operations - Logistics Viewpoints",
-      "summary": "When AI Agents Lose Focus: What Google’s Research Means for Supply Chain Operations &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUw1V0ZHSlBIVndKT2pzdjM5bExOYmlBdkFoTUdITnVGUXhnSEhYaGlRWGIxMmhtZHkzeXhUSk4wb2I1cHAwVzJ5c25kR3VjT3dWUnJkSWVKWFR2cTctdVFxWHRoZ0ZLb2xvQnFJOUZHdkdvbVJQNzJVN0JRcE1NOXJ0YTFkTEQ1MDdOd0kyeDBnOW9BUEhuNjB6dFYtSTJyMFIyUGZxRUE2UG5IT1Y2Q1BvaVUyNGpNRHRKN3VOdDgyTDA?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "Logistics Viewpoints",
-      "published": "2026-11-11T08:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Agentic AI",
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "16d92473e50be2c2a48fa3811626080e3c033901",
-      "title": "Adobe Max 2026 - bringing agentic AI to the content supply chain - Diginomica",
-      "summary": "Adobe Max 2026 - bringing agentic AI to the content supply chain &nbsp;&nbsp; Diginomica",
+      "title": "Adobe Max 2026 - bringing agentic AI to the content supply chain - diginomica",
+      "summary": "Adobe Max 2026 - bringing agentic AI to the content supply chain &nbsp;&nbsp; diginomica",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZklLQ3ZEWmhJM3FyQXhDRFZZbGJ0TF95d0E1bmtSSHlIck9hUTJ6ZkxZVkwxZFdKR3A4VHJ1bXZjODZ3VUZlMWR6RHFSaWMySWFJbkpiMHlzYmtDMHZoR1RpSUcyNVRfci0xZV9lSXVtQzFNSy05dTNkZ3FzR3BoQzZtTHY?oc=5",
-      "source": "Diginomica",
-      "company": "Diginomica",
+      "source": "diginomica",
+      "company": "diginomica",
       "published": "2026-11-11T08:00:00+00:00",
       "value_streams": [
         "PLAN"
@@ -1354,12 +1299,12 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "73bd08af6326b7594e092ac409e179009db0f983",
-      "title": "Retail Analytics Market worth $23.21 billion by 2032 - MarketsandMarkets",
-      "summary": "Retail Analytics Market worth $23.21 billion by 2032 &nbsp;&nbsp; MarketsandMarkets",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GS1dmejZGVGt2VkRGR0ItbDBjTHNaeFI2SkZOU1dfbVRaUTFVX3dLby1ibFI0QzdiWFFSMnhReFZsc1NkX3pTMGFVaGR1c2dTcHJ2THQ2QW9VNEEwZFg3NTRVb1A1NG1Cd3Z4cXhWZTY4Mm1PWHFpV1Mwd3NLUQ?oc=5",
-      "source": "MarketsandMarkets",
-      "company": "MarketsandMarkets",
+      "id": "1dfea9f7af43f291ffc7819ab496909984a96e49",
+      "title": "Operational Analytics Market Size, Share, Trends, 2034 - Fortune Business Insights",
+      "summary": "Operational Analytics Market Size, Share, Trends, 2034 &nbsp;&nbsp; Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUdhaXRvVnhJRl90R1pEXzJubS1LaHJkYmtnV1NHNm5hdmMxNFdzR2xtZGtSOUZ4ZkJrSTNqN3hUMFNuWnltdXlib0szeHVDdXRpaEpseHNDRUJYZ2JLMDZTNU1CQlVETXFTV1ZvMjF4QktxTHJNSXdKelA3dEx4aA?oc=5",
+      "source": "Fortune Business Insights",
+      "company": "Fortune Business Insights",
       "published": "2026-11-09T08:00:00+00:00",
       "value_streams": [
         "PLAN"
@@ -1380,18 +1325,18 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "e97a096e0461b17f36567a3b9a3183fc1b154bbe",
-      "title": "China AI in Supply Chain Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
-      "summary": "China AI in Supply Chain Market Size, Share,Trends, Growth Analysis Report, 2030 &nbsp;&nbsp; MarketsandMarkets",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjAyVk9FRXdIanhsanhiLXo3b0MwWnpXYjRvVXF6YVlHMkdqMjJ2akxCVzNOUkk4NTJoV0ZyR2VrMFJjaFVGNG12TFdFTkFyVWRZYWlQZUZiZjhBdEticV82SGxsc0NSUUEtclo5SWszS3dEdENhQWQtclRGMHNiNlNIUDhiQnc0S002dU5GcTlYd18z?oc=5",
+      "id": "73bd08af6326b7594e092ac409e179009db0f983",
+      "title": "Retail Analytics Market worth $23.21 billion by 2032 - MarketsandMarkets",
+      "summary": "Retail Analytics Market worth $23.21 billion by 2032 &nbsp;&nbsp; MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GS1dmejZGVGt2VkRGR0ItbDBjTHNaeFI2SkZOU1dfbVRaUTFVX3dLby1ibFI0QzdiWFFSMnhReFZsc1NkX3pTMGFVaGR1c2dTcHJ2THQ2QW9VNEEwZFg3NTRVb1A1NG1Cd3Z4cXhWZTY4Mm1PWHFpV1Mwd3NLUQ?oc=5",
       "source": "MarketsandMarkets",
       "company": "MarketsandMarkets",
-      "published": "2026-11-06T09:27:32+00:00",
+      "published": "2026-11-09T08:00:00+00:00",
       "value_streams": [
         "PLAN"
       ],
       "technologies": [
-        "Artificial intelligence"
+        "Supply chain technology"
       ],
       "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
       "decision_opportunities": [
@@ -1481,6 +1426,33 @@
         "Inventory and expiry optimisation"
       ],
       "relevance": "Medium",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "b1f99f4e11e8ec6fd1eb871d6ce07381318d31c0",
+      "title": "An AI Playbook for Your Journey to Autonomous Planning - SupplyChainBrain",
+      "summary": "An AI Playbook for Your Journey to Autonomous Planning &nbsp;&nbsp; SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGIxOUZwcHZfVHp4M1hKSmZ6T1VFbTkyUi1BMGtJSkRZT2QxOXJoTC1TcDUwRUFqWkQ5dWFaSUhUY08zNThjRTMydG5NYjQwMWZOYUlaUllwcDZWSVBnTkYtRDdVdmR3N2pJd3dzYTZ0ZzdYekhQVjVVUjR1OXlacG56VWNRanM2NUh2YkhDUWdVMFR2akpFMVE1d2FmZHkzcHVUbkJXeXpPUG1QOXpnR2xCa2pCZGRxb1hMeFNzam4wMzVxbUJwdzE5dlJ4RTktU1FwNQ?oc=5",
+      "source": "SupplyChainBrain",
+      "company": "SupplyChainBrain",
+      "published": "2026-11-04T00:33:23+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Artificial intelligence",
+        "Automation and orchestration"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
@@ -1856,13 +1828,39 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVU9WUEY4eWtpM042dkV6clpyVkVQeXExU0JKNFcxQzFEWUR4d0pYNHJWZm5faW1TblUxMnZ1MUV4eVY3Nk9oM2dKaTlpeVFKRGgxUGRncDdiVW1fNG02UXM4VUI4ZzdSblBPX2VmT2ZlTzljMWtJX3lTNFAzRkxkd0xwNXZYTm1Edzl5U1RXX3NYZk5qTklzaTVQOW1EcDJveWdoczRCQUZFd1dHblEwbDBn?oc=5",
       "source": "Logistics Viewpoints",
       "company": "Logistics Viewpoints",
-      "published": "2026-10-22T11:00:00+00:00",
+      "published": "2026-10-22T07:00:00+00:00",
       "value_streams": [
         "DELIVER"
       ],
       "technologies": [
         "Artificial intelligence",
         "Prescriptive analytics"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "85e72af40592e1b46fa79a9e2f8ce9d3f987cefd",
+      "title": "The AI Bubble Meets the Supply Chain: Where Is the Productivity? - Logistics Viewpoints",
+      "summary": "The AI Bubble Meets the Supply Chain: Where Is the Productivity? &nbsp;&nbsp; Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXdHZGo5T1RzM0E0Z1JqcFU0MmlTdkc4YTd4Z0NGQ2hOQXBvTjc0UVEtc1R5Tk8yaVNzOU1NaWttQk9QWkVNaW5vZ2ltWDR0OS00OVpTcDJWeVVSRDliY1N3cDdpc2xma3JvNnJYaER3dTNiNmhRMjdZRWZ3YTgzVXhPOWY5LWM4SjFyUzZZMTJPTElVdFhvUVN0dXZfV19IMmFpQnZRR0xDQQ?oc=5",
+      "source": "Logistics Viewpoints",
+      "company": "Logistics Viewpoints",
+      "published": "2026-10-22T07:00:00+00:00",
+      "value_streams": [
+        "DELIVER"
+      ],
+      "technologies": [
+        "Artificial intelligence"
       ],
       "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
       "decision_opportunities": [
@@ -2117,32 +2115,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "ba24ace840d0cce6cd156fff4469f3d53c1f5074",
-      "title": "Blue Yonder Is Redesigning Supply Chain Software Around Decisions, Not Screens - Logistics Viewpoints",
-      "summary": "Blue Yonder Is Redesigning Supply Chain Software Around Decisions, Not Screens &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeUxsM04zSUgzUXRTWGpOX2RfUXhqenpGR3BxZ29mTDVtcDZHYktKbXpZUTZEOFBobFBaaWZwWkg2ckRDVWdQRUgzcGl4a2NtV1dpQTZwMHoxVl9oVy1oRVV5Wm9DOGlJN3lndXUtUC1aT0RHUWx5bzYwSlJTLXl2d0F4cE1waEI0ZEZKTnlPQ2JlVnQ5YlppOTNKWFpkVk83WE83ZnpFZGdhRkx1NDZNbjVnNVd0eklEYk1CTnJ3?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "Blue Yonder",
-      "published": "2026-10-14T07:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "07e45b2d03536581350f2e38869b6c9545db97b8",
       "title": "Twins in the warehouse: Why digital twins are becoming supply chain’s decision infrastructure - Supply Chain Management Review",
       "summary": "Twins in the warehouse: Why digital twins are becoming supply chain’s decision infrastructure &nbsp;&nbsp; Supply Chain Management Review",
@@ -2295,32 +2267,6 @@
       "use_cases": [
         "Manufacturing and release orchestration",
         "Predictive batch and quality intelligence"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "e26adbbe2d81c30029cdef125d4745688178f9e2",
-      "title": "Outthink Industrial Risk: How Decision Intelligence Prevents Operational Loss - SSON",
-      "summary": "Outthink Industrial Risk: How Decision Intelligence Prevents Operational Loss &nbsp;&nbsp; SSON",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG9WNDllNWFZVUFRRzA4VDJ6Z29NWlZSR3YwNVJ2bXFJa19wT3VFaGVkdmw3cWpfQlE2ejFfMEZ3d01aSW5Ma0JNeVNTemVVTGI2aGotOTEwVEgwaUZmSmNpeXprN3hxaVN3Y3FSckxSMEdJUF92MnBmZ2NxdGJDMWlURU9uRXVGVXczekM3NmM5dXdiY000QWI0U2xUYWNQTjJjd0YxaWRjWXhTU3pZ?oc=5",
-      "source": "SSON",
-      "company": "SSON",
-      "published": "2026-10-08T07:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Decision intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -2910,32 +2856,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "154c6e8bfabd04a7d97858c553b670b85fa22ce4",
-      "title": "SAP Builds Supply Chain Intelligence Into the Enterprise Backbone - Logistics Viewpoints",
-      "summary": "SAP Builds Supply Chain Intelligence Into the Enterprise Backbone &nbsp;&nbsp; Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlpfSHF1QXE2WUxJaGZOVFo3OFU4TzJwZlY3dEx1bWZRMVU0N29rd1g1cDAtalhlQS04MnlCLXpELW9BXzRjTnZfY29NVXVJcW1BWUJvb2JacVp4V0M5WE0wY05zaDBZVWxnNDRoWW5zckJxZ2hCZmNLZ3hHT2JscVhYUTVSZjg?oc=5",
-      "source": "Logistics Viewpoints",
-      "company": "SAP",
-      "published": "2026-09-28T07:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "912b93388761b39b2873380811a98a16e1c80d9b",
       "title": "DHL: Agentic AI Reshapes Supply Chains and Workforce - Supply Chain Digital",
       "summary": "DHL: Agentic AI Reshapes Supply Chains and Workforce &nbsp;&nbsp; Supply Chain Digital",
@@ -3010,32 +2930,6 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "435f9ca6fc37cd0b8abf180b717262e7ba859217",
-      "title": "Pharma affordability must be designed upstream, not fixed at distribution stage: Industry leaders - ETPharma",
-      "summary": "Pharma affordability must be designed upstream, not fixed at distribution stage: Industry leaders &nbsp;&nbsp; ETPharma",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQlJyVmFUZ3MtUmw3WHpHNmlMX3hIekVJX1NfZ0EzWEhlcVdMU29iV3p2eldmOUduSTJtdk12ekNWMVgxc2h5UmVCRTBKQVM4RTZUazNGTklFbERCWkM2Y1BiXzlpc2tVWlJRdHgyRDd2U2hhczlTR0hEbzdZVFdTNTM5SU9URGNOU29qeWlEUmJwcHR3VHJvaW5SZElQcFhDcUhsOGdVZ0dLaWtYa1VvcWg3REp1ZGRNT3hMOV9Dd2llWkJGcGduajVkaU94X21yWW1lamRxT09mSmNIaXVGak83X0dOTGJPVVZuckstcmx1X0R1d1hqd25NV1lnc3dsLXZGa1VabFR1S1pLVWfSAZICQVVfeXFMUGVFdlU4MGF1ZE5EMFhmaHJqaWdXTGNZR1E2cmN6ZmtoclJ1VlYzRk8yQTJZUUk1YXRpRjhuRk9Fei1nQ1JlNHR0RDUwQ3drU3lDaGUza3lrSW1CdEFZVWt5NGZ3a2ltZ3NuVzd4ZlNld2hQOW5VMmY3ZnBSd3ZKdy1KRXNjVkkzSTVyMlNINmNVWlpwSUt3dGVGNEtBX3RJUjFudjVYcER5Qk5jQUF4Wk9GcjBMTHJETVdCZm9CS2ZMMk1WcmpEVXFCc3BzTWdGTXFRa2VhbzJBR3V5MkUwV01CQjFId3hXNjc5U3ZtMjZ3RTRlekRjaG5SWUp0UGtuUGU4UUREZDJVZjUxdkJwbzFOQQ?oc=5",
-      "source": "ETPharma",
-      "company": "ETPharma",
-      "published": "2026-09-26T07:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -3467,13 +3361,13 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "2ef2eab98650ed48202218602948546f9cf416a8",
-      "title": "From Clinical Success to Commercial Readiness: Preparing Emerging Modalities for Launch - Contract Pharma",
-      "summary": "From Clinical Success to Commercial Readiness: Preparing Emerging Modalities for Launch &nbsp;&nbsp; Contract Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalQzM1U1cUd0enpFQ2xMbF92eXNqRnNmVURPZXlXakJNT3NDeXctSF9JV1NjYmdvWFUxTEhnTnVTalk4T3lwUmw1V1VUWDJGY2thLTlxOGo3N01FUTZXYXVHNmNWZ3R1U2V6Rjc3LVl0YnZ2Ri1zNC0wZXUzaDFkYUJhMTY3SzZzZ3BTdl93NUZkaEJLOUZhSU9paHpwd25OMHRyYTNFTlVZT2MzWTVZOTlNN0p0MzlSU0E?oc=5",
-      "source": "Contract Pharma",
-      "company": "Contract Pharma",
-      "published": "2026-09-09T07:00:00+00:00",
+      "id": "388e1a6f9fdc88e2c59d0be6edc327e780184428",
+      "title": "Endpoint Clinical buys Bluefin to move into clinical supply planning - Dealroom",
+      "summary": "Endpoint Clinical buys Bluefin to move into clinical supply planning &nbsp;&nbsp; Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVBCcnlQMl9HSkJYcXZyaVA1LTZhckZSYjJyY1JzU1JsRVRrei1jcDhwT0dJWDZUc2h0bVNnMUtqU3Y1cEJTX01DalpsQXNpM2d4MTBJQlZLTy1MYjRxUWlIdUROUGJ2blc0aWhVMFdKRjJ6eXhpUXJOd3NSRFh4LVFCb3oweFo2WlpzQjB1blEwYmpSNlRuS00xZUVKWXFLRjJQSw?oc=5",
+      "source": "Dealroom",
+      "company": "Dealroom",
+      "published": "2026-09-14T07:00:00+00:00",
       "value_streams": [
         "PLAN"
       ],
@@ -3488,6 +3382,32 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "84738f68328f1c29d34b5a9e96fac7f0e85c3707",
+      "title": "Fundly.ai raises $4 million in pharma distribution funding - Voice of Healthcare",
+      "summary": "Fundly.ai raises $4 million in pharma distribution funding &nbsp;&nbsp; Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3o1dHhVU0x0Mkl1NkZETnV3ZTh3V0JxdUU4OW00dm11N1VOX3U1YzlTaGNqdW8zZUJoVlRtemd1cDJCcGZBUHBscl9KZHE0Szk5SXdZUHNZWWJ3UGpCYWZLUkg4RGo3cHd2SXp6WXAtTlkwYVRwQW5FY1RpMXpJY2haV0wyWUk5Wnh5UFBpSnp6RTRJU0Q1UWZ0Z1ZlZw?oc=5",
+      "source": "Voice of Healthcare",
+      "company": "Voice of Healthcare",
+      "published": "2026-09-10T07:00:00+00:00",
+      "value_streams": [
+        "DELIVER"
+      ],
+      "technologies": [
+        "Supply chain technology"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -3676,32 +3596,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "e450019a2fe710b08ff3443be871e12181dad2cf",
-      "title": "Global Supply Chain Disruption: AI in Consumer, Retail [In-Depth Analysis, 2026] - Klover.ai",
-      "summary": "Global Supply Chain Disruption: AI in Consumer, Retail [In-Depth Analysis, 2026] &nbsp;&nbsp; Klover.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUnB0aDZoMVEwRE1vTWtaODVjMk5oaFM1ajRnR3JpM1MxdHFjNjktUF80Z0hDeE8wbWVZdGllUncwTTNOMVh3WnYwblpfczRSYko2Z08zQU82S2NqOXVwVG1SbTRYclk0c0R0OTBjTHBzRVE2aHZXOFFVUU5rdnZTN1hIZ2NzNHRneU9lMmh2Wk0xN0lVd3hwd0Q0OFZBUQ?oc=5",
-      "source": "Klover.ai",
-      "company": "Klover.ai",
-      "published": "2026-08-29T07:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "9c22b615813d6855e4397b6d0d3cb00603c909b9",
       "title": "Clinical Trial Site Startup Supply Checklist - CASRAI",
       "summary": "Clinical Trial Site Startup Supply Checklist &nbsp;&nbsp; CASRAI",
@@ -3739,6 +3633,33 @@
         "PLAN"
       ],
       "technologies": [
+        "Artificial intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "5b8d981ad3db2697907842a42ddba267b3ae02ed",
+      "title": "Capacity Gap Pushes Supply Chains Toward AI Agents - Supply Chain Digital",
+      "summary": "Capacity Gap Pushes Supply Chains Toward AI Agents &nbsp;&nbsp; Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ09idG9YWTFsVzFFbjJLb1RGTm90bE9XeGtoTkk4WnhzUU5SWTFNN0pTdll3ejc0YVJubEJWbkVEU1FDckFPLUwwV1J0bHZCQ2luX0hQamVLQlFmTWtELW1BRWl2UlNTSkhleUdLcGJmQzR3S3U2SlB4UEgxY3dmSUNnM1oyc055bFhOYlFHRQ?oc=5",
+      "source": "Supply Chain Digital",
+      "company": "Supply Chain Digital",
+      "published": "2026-08-26T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Agentic AI",
         "Artificial intelligence"
       ],
       "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
@@ -3855,32 +3776,6 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "b5ccd8edf34c278c3c8c4099d3e7e47249a6f915",
-      "title": "Logistics captains take on VCU supply chain management program - Army.mil",
-      "summary": "Logistics captains take on VCU supply chain management program &nbsp;&nbsp; Army.mil",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdllGZm10cEt6aEUyR182SERIR2NyZ1FXdmRFSFlhdTRuTEFRRHRaRVRlS1dfVER1U1dCWGZLQmtqUUxIZDlKN1Q0VU9kOVBLX0dFbkxRVG9oOXJjMGlhTmFod0c3ZUN0Q09FeUpEcFk0SS11ZC0yS3h3eEZ6OXRWUXJlTzNnSm9KTzNEb19OWGljREZCS3JNc2VlU2VYVVXSAaQBQVVfeXFMT2NTd0pNSnlDWl9BTUstcG1mRG5qZERTakJWcUN2R1BBeUwyZW92b3NNemtYOEFHZV96VnlzQW5fTlpzTlhOT3MzSkpxcFNuSWNMbmhiSXhyYlZQX2wtSUpldWtaVHBMVUxrMHctWk5YQlFKaXlXRzEyb1lVVGRFNEh4eDNkT2dfQlZEenk1YmpMeHRuRW1EbW1XVlllWTZybWVCNlE?oc=5",
-      "source": "Army.mil",
-      "company": "Army.mil",
-      "published": "2026-08-18T07:00:00+00:00",
-      "value_streams": [
-        "DELIVER"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
-      ],
-      "use_cases": [
-        "Predictive site resupply",
-        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -4231,6 +4126,32 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
+      "id": "91c7d966b0d41b09121e822d34795ccade71fc5f",
+      "title": "Manhattan Associates Introduces Sightline™, Bringing Decision Intelligence to Supply Chain Planning - Yahoo Finance",
+      "summary": "Manhattan Associates Introduces Sightline™, Bringing Decision Intelligence to Supply Chain Planning &nbsp;&nbsp; Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0VlMDROZDAzUzQtUmE0a0xuTWVEODdnbVdwaFV5dnVmc2dwNi1HYkZKX0FOZUdwRUtkSmhJYldLd2lxN2QxeksyYW1pSUkyRXVUU2x2RUNhcFNDRTlvbGpTMlA3Tkx4WnY4elY5eWp5VTMtazY4VXhGQXdHM0dreHVieWFOaVozRXNYelo5QkRTdkEzT3JHQ1BCcjBhU1drTU9aTlNkcHVRck1LdXdlbG5SVWo?oc=5",
+      "source": "Yahoo Finance",
+      "company": "Manhattan Associates",
+      "published": "2026-07-28T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Decision intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
       "id": "4cc2f0762bb1e5e549213f8fac3a473adc82cba8",
       "title": "LogiPharma Digital Supply Chain Connect announces 2026 agenda for pharma supply chain summit - Manufacturing Chemist",
       "summary": "LogiPharma Digital Supply Chain Connect announces 2026 agenda for pharma supply chain summit &nbsp;&nbsp; Manufacturing Chemist",
@@ -4315,6 +4236,32 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
+      "id": "719de2cc76bd9d07839cb7bfc1488d290c318fa0",
+      "title": "project44 Launches New Business for Logistics Efficiency - Supply Chain Digital",
+      "summary": "project44 Launches New Business for Logistics Efficiency &nbsp;&nbsp; Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT29DVVZDalh1Tl80SDBwQkFudlV6MGhRS3o4YU5tdENmY1JuMFRzVHVrS0hITDc4aGVrQ0JsZVlHNDYweWdMY3NrYWRMaWEzNXJ1bnVWQlRQNWxISjhMa0RiSDFCYk1BMWFreVloNWxXWUVZSzlMV1ZTRE80dzg2aHZNR2ZGeUV4MDQ1eDZHcmF4V0hJTFN3?oc=5",
+      "source": "Supply Chain Digital",
+      "company": "project44",
+      "published": "2026-07-15T07:00:00+00:00",
+      "value_streams": [
+        "DELIVER"
+      ],
+      "technologies": [
+        "Supply chain technology"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
       "id": "259d0c17214218aff12e97beaf05a6731e097d92",
       "title": "Interpretable reinforcement learning with structured policies for prescriptive supply chain analytics - Nature",
       "summary": "Interpretable reinforcement learning with structured policies for prescriptive supply chain analytics &nbsp;&nbsp; Nature",
@@ -4327,6 +4274,32 @@
       ],
       "technologies": [
         "Prescriptive analytics"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "170e45a50959b4772312b3d165e0eed36fdcca1c",
+      "title": "Auger Raises $50 Million to Build Autonomous Supply Chain Operating System - PYMNTS.com",
+      "summary": "Auger Raises $50 Million to Build Autonomous Supply Chain Operating System &nbsp;&nbsp; PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTlpwZ193QzhuMHJxaFE3SWFsRzVFRk04Q0tSOGU5cnJRSkRiWDlXeEJBU21aeUtKbG1jYmR1Vnp1NTAtSG9pTGFZVzQ2emVLWEYxTXdGdGk4S09yZDJPSGI0Tmc4Umx4cEd6WDdiTUZtSmtlVVVaSUJ3cjc1YUVqUkEtRE56R3FNUWhzcWtycUo4eXFVY3dsZmhtbWdfZ2x1cE11UTVSbjNMckhlTjB0M0NRc3F4NFcwelV4WDVnOVpOdG1X?oc=5",
+      "source": "PYMNTS.com",
+      "company": "PYMNTS.com",
+      "published": "2026-07-13T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Automation and orchestration"
       ],
       "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
       "decision_opportunities": [
@@ -4530,6 +4503,32 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
+      "id": "c688dd093fde8a0cc667304242fcb8cae7667738",
+      "title": "Predictive Analytics: Intelligence-Driven 3PL Partnerships - Supply & Demand Chain Executive",
+      "summary": "Predictive Analytics: Intelligence-Driven 3PL Partnerships &nbsp;&nbsp; Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRmRGZmFMZnJQbmtQMGVvM25hNUhWSGtHbWxSTjNuWEVXXzRHNFB5MHVjZjFfTjJxTjhuaHh0dFFfRkRySEl5Rzk1Rko3aGFMV2RpWDBKTDAycjk3LTdBRmRaUko2YzFsemFvMFJNLXBFR3kxelRTY0ZBb2hCb3otTkw5SE50TFJva0VvRE5JRjMzT0FwaTRyR3hHMDBwMFphTTRwTVFZNThHdUNXVE0xYVVoajNzN3BvdmdtLXhObnU3NU9kUWw5NE5Vcjl1NmU3TDhHZ0ZMcUtBSkVOcGlNamthcFhZcXV3MmxLSHpRNUc?oc=5",
+      "source": "Supply & Demand Chain Executive",
+      "company": "Supply & Demand Chain Executive",
+      "published": "2026-06-21T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Predictive analytics"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
       "id": "d60848830e53e7600fe5b9da47e84a3613a671e7",
       "title": "How Multi-Agent AI Turns Supply Chain Data into Decisions and Actions - Amazon Web Services",
       "summary": "How Multi-Agent AI Turns Supply Chain Data into Decisions and Actions &nbsp;&nbsp; Amazon Web Services",
@@ -4683,6 +4682,33 @@
       "use_cases": [
         "Predictive site resupply",
         "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "35edb7cd38a4db3a2fdaca3ac622d20cfb64a532",
+      "title": "Gallo Invests In Agentic AI To Improve Supply Chain Capabilities - Forbes",
+      "summary": "Gallo Invests In Agentic AI To Improve Supply Chain Capabilities &nbsp;&nbsp; Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeV92eVJBTGxNTHFBaWJLNW9qQ3FzVXhpZ1hHdE0zd3MzQTJUNjhia2FyVy1uLTlPYVIyNTR5cTNjNnVrUXZELUJpLXd2Y21DMkZQSVNuUWVaYUZBTDhERHNYRUpRWDl1dFkzckhsZGY0Tng1bG9kRTVLcWlTVUs1TWdQbW5NTkhOd3B0WGVCVDUtN1ZibnlFUndLS1hnWmpHbFR5UU1OQjJOVzNfMlFQeFl4Y19BZk1z?oc=5",
+      "source": "Forbes",
+      "company": "Forbes",
+      "published": "2026-06-10T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Agentic AI",
+        "Artificial intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -5030,6 +5056,32 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
+      "id": "e68567a69be0727ccb04d57dccd4aac8c9c7d44b",
+      "title": "Researchers develop AI-powered digital twin system for vineyard water management - New Food",
+      "summary": "Researchers develop AI-powered digital twin system for vineyard water management &nbsp;&nbsp; New Food",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc1lQRFJmbnpQOVlUY0tLUFBwem1mdnFaTUtyeEtQNi1iVzFjckc5dHNaanJidW45dDV5RGUwZDZCVHNpNERsQzU4VVZFU2ZxcVZQZWlNNDFoZUdsbndvWVR3NVBta0owdDRwMW5FaTdmRzRPVXV1VkYta05kRjBSTE9oaHh6QU9Ic2xFMHRqc2RiWHlrNTgwUXlLMTJ4SFNQakxFM2JDeUxOWThsREl1bDRSdVZxSWY2VE1Scmp6NHRCMUQ4OWp6cDBZZWNJUQ?oc=5",
+      "source": "New Food",
+      "company": "New Food",
+      "published": "2026-05-19T07:00:00+00:00",
+      "value_streams": [
+        "PLAN"
+      ],
+      "technologies": [
+        "Digital twins"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "use_cases": [
+        "Study demand sensing",
+        "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
       "id": "78f925a863c64ee5f05715d05438952d4b745c09",
       "title": "Annora Pharma expands partnership with AltiusHub to strengthen AI-driven serialization - Indian Pharma Post",
       "summary": "Annora Pharma expands partnership with AltiusHub to strengthen AI-driven serialization &nbsp;&nbsp; Indian Pharma Post",
@@ -5140,11 +5192,11 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "9de34567c40df32e3a79fd4a15fa7f9dfb507537",
-      "title": "Moving Toward a More Autonomous Supply Chain - SAP News Center",
-      "summary": "Moving Toward a More Autonomous Supply Chain &nbsp;&nbsp; SAP News Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWUZTNTk2ejI1YTZFYkpyU0U2enNBTVFremF0MUlEY1ZvZTM3N0RFZ2RMbmJ6TkVDOFVMTVBxaGlIdkhoRkl0TDNIcVJPak5DdjlaNW5DRVN4R1JyOThnZWFWUnJWT1d0RlE?oc=5",
-      "source": "SAP News Center",
+      "id": "4f79c62f2c2b291a6f805dc715df50bf9d0b034e",
+      "title": "SAP introduces Autonomous Supply Chain Management - Computer Weekly",
+      "summary": "SAP introduces Autonomous Supply Chain Management &nbsp;&nbsp; Computer Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkpTWXBXS2JoNGFwRzdfMWFrcTVjOVJJcVhaa2FSRVFHWndoUDI5MTljOW5QSmFCY1lvOGxkeHoxYnBNcjhfZTBPU3BPazM5NkNLZ0hsVEFtTzhCTFRyeEZ0SjlYVkFzRldUcGlodmZzM05tb25mZzJSM256b1NWNHk4RGpTanJuWVlnSFJiYmpuTGV5ME5SbjJCMWxOb2pMcXR0WFk4aHZsUQ?oc=5",
+      "source": "Computer Weekly",
       "company": "SAP",
       "published": "2026-05-14T07:00:00+00:00",
       "value_streams": [
@@ -5166,18 +5218,18 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "ffbb7e7eaff1d46b21eede17eb13433b4e71283d",
-      "title": "Resilience management in clinical trial supply chains - Deloitte",
-      "summary": "Resilience management in clinical trial supply chains &nbsp;&nbsp; Deloitte",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVGRXb0hnVHExN1paT0NRSkZPYjJueEJqQk00ZGM2ZjVIS05SbUJTZzFfM2tyQmEyQUVZYWJZN0FEeGlKOVhsN2U3Y25OOVdMejdEc0UyQzZsN3Q5NmRRbmt6eW1lOG5GV05uRlY2Zlc1d3hUQUpnQ3dMR3ZGdThvMGhVZFJzRjFEcTE4Z0FSOEJoNzd4MUhzN2h0WGUtMEZpNTh0M3FKNXZ2Rm9leTFwaXd5OUwtV3ZrWHJpNFdDUk1WOFY5ODlYUzkxSWcyUQ?oc=5",
-      "source": "Deloitte",
-      "company": "Deloitte",
-      "published": "2026-05-14T00:42:06+00:00",
+      "id": "9de34567c40df32e3a79fd4a15fa7f9dfb507537",
+      "title": "Moving Toward a More Autonomous Supply Chain - SAP News Center",
+      "summary": "Moving Toward a More Autonomous Supply Chain &nbsp;&nbsp; SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWUZTNTk2ejI1YTZFYkpyU0U2enNBTVFremF0MUlEY1ZvZTM3N0RFZ2RMbmJ6TkVDOFVMTVBxaGlIdkhoRkl0TDNIcVJPak5DdjlaNW5DRVN4R1JyOThnZWFWUnJWT1d0RlE?oc=5",
+      "source": "SAP News Center",
+      "company": "SAP",
+      "published": "2026-05-14T07:00:00+00:00",
       "value_streams": [
         "PLAN"
       ],
       "technologies": [
-        "Supply chain technology"
+        "Automation and orchestration"
       ],
       "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
       "decision_opportunities": [
@@ -5240,6 +5292,32 @@
       "use_cases": [
         "Study demand sensing",
         "Inventory and expiry optimisation"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "9ff72915934a86a53208940305ba64e7cd49a9b6",
+      "title": "Help Shape the Supply Chain Decision Intelligence Market Map - Logistics Viewpoints",
+      "summary": "Help Shape the Supply Chain Decision Intelligence Market Map &nbsp;&nbsp; Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGlXNlI5SEExd3J1ZU85N1ZYOVJzVzkxcXJ3VUFzaVRobjg5b016TENFcHpPMFlZQXFGXy1jdWdlWWMzMnhSWG43QzdpTUtGeTF6c2diSmM0T21FWVU5QXhRVkpva1pOSU1IYmc3dkZYMFV4WV9taVhEMWVudU1HSG90aWU2ZTYxUXNfOUIzYWoteVRvcTg5NE9nUHJPTFdsTUlMQ1hOVQ?oc=5",
+      "source": "Logistics Viewpoints",
+      "company": "Logistics Viewpoints",
+      "published": "2026-05-12T07:00:00+00:00",
+      "value_streams": [
+        "DELIVER"
+      ],
+      "technologies": [
+        "Decision intelligence"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
@@ -5507,58 +5585,6 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "6e862c222c01937b85d6f9b2f082a1b619342e67",
-      "title": "The Evolving Role of CDMOs in Shaping Clinical Trial Success - Contract Pharma",
-      "summary": "The Evolving Role of CDMOs in Shaping Clinical Trial Success &nbsp;&nbsp; Contract Pharma",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGpwUU85NUJzRDN2aDd2S1djNzJ4OHZlbTVjSWZySXJvY2tlSHZFdnFBd01pRE9WSUZsM1BncHJLeWpWRjQxN0NMeHZuc3pXajA0Q1d1dDYyaF9lODFvcWlYX1Ezb21hc3Q4aW9odkxwMjFBUjBRc3VyQ1ZLM3lPakRmRnpIOUVTQXRBZmd5V0dCQjI4R0xwLUtSRmp4RWpycVZaYnFB?oc=5",
-      "source": "Contract Pharma",
-      "company": "Contract Pharma",
-      "published": "2026-04-29T07:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Medium",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "fc2895adbcc832376d25b0e3cf5ffcfc262c0e1b",
-      "title": "Perceptive eClinical Launches Technology-Enabled Clinical Supply Consultancy in Alliance with Trialzen - PR Newswire",
-      "summary": "Perceptive eClinical Launches Technology-Enabled Clinical Supply Consultancy in Alliance with Trialzen &nbsp;&nbsp; PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYXBVWTdOeHQydFFoVFhRMEZncEVlVXNVMjBfSXl1UzdScmtiWUw1bFp1OHFhTlJEWThjaFJ2QjVZR3hJVFVhU013MFIxWEo5d2ljLVBMenZzNElGUU41czZDM3FsR0xteUNld3AxcTZuaDF1MTJnZVF3dDE1SHFDM2xaaGZpQXU5SkY2amJodXdrcUJqM3dFdGFJX2NYU2JldklXNFd2YkM3YkpSU25qQUZXWndvbTZmVmYyMnNmTnVfVUcxSUVBSlJZYlBQLWM2eW1pY2ZHUFdITy1OU2tWLW8yNXB5UXhqOFl1dnhB?oc=5",
-      "source": "PR Newswire",
-      "company": "PR Newswire",
-      "published": "2026-04-27T07:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "602ddf41956ed071e2138bea37599741fc76f959",
       "title": "Relay Therapeutics Announces Clinical Data for Zovegalisib - GlobeNewswire",
       "summary": "Relay Therapeutics Announces Clinical Data for Zovegalisib &nbsp;&nbsp; GlobeNewswire",
@@ -5597,6 +5623,32 @@
       ],
       "technologies": [
         "Predictive analytics"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "relevance": "Emerging",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
+      "id": "9b5dc790b029c2497f13e143e958e7261924f1cb",
+      "title": "What Is Supply Chain Decision Intelligence, and Why It Matters Now - Logistics Viewpoints",
+      "summary": "What Is Supply Chain Decision Intelligence, and Why It Matters Now &nbsp;&nbsp; Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRG5PQ3ZlMkZkazl6ZzNZS3FoYzdQUmlxOG5RejhEaEgxYi1mdzQ0cTRkOGRMX2p5SDRNTjZCNTlhajlxZGhKTkM5a01TTjc1NVp4dXhGZS1YbGpxbVRKa0s3dF8zYUdldjV1NFB6cDJqYlRTRkFqMU0ySklHS05WdHBXYjA2S1RWNVpkLTlPeHZVVFRiRkRiWlEwaFlFUW5maGhISWUxTElrZmtCUUE?oc=5",
+      "source": "Logistics Viewpoints",
+      "company": "Logistics Viewpoints",
+      "published": "2026-04-23T07:00:00+00:00",
+      "value_streams": [
+        "DELIVER"
+      ],
+      "technologies": [
+        "Decision intelligence"
       ],
       "clinical_application": "Potential clinical supply chain relevance: depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
       "decision_opportunities": [
@@ -6193,39 +6245,12 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
-      "id": "266eb634fa5fb780af589331381fc1ab3dca0b4f",
-      "title": "The Role of AI in Predictive Maintenance - IBM",
-      "summary": "The Role of AI in Predictive Maintenance &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XWkJ4RmVkN2ZIMXN1R1Zod3lUbXJoN0JTaHNZamI2V1JxZ0JzUlU3Qkh3SlFFY0xtaWJWc1FtaUdtZ1FFSDQyVTBwQkVHSTZJM1Y5TE5EUGF4ZEFMeFFPeFVZSWlXSERSVV9UZFJ1T1U?oc=5",
-      "source": "IBM",
-      "company": "IBM",
-      "published": "2026-01-28T08:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Artificial intelligence",
-        "Predictive analytics"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
       "id": "de145d9abc06f60da4a214f81d90e7dd10876ddd",
-      "title": "Global Pharma Supply Chain China 2026 | 21–22 May | Shanghai - STAT Times",
-      "summary": "Global Pharma Supply Chain China 2026 | 21–22 May | Shanghai &nbsp;&nbsp; STAT Times",
+      "title": "Global Pharma Supply Chain China 2026 | 21–22 May | Shanghai - The STAT Trade Times",
+      "summary": "Global Pharma Supply Chain China 2026 | 21–22 May | Shanghai &nbsp;&nbsp; The STAT Trade Times",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDJuYWx5T0NpZG9RQnpiM19adWZ0OVlXdXRuZW5UbmhwWTJZSWh0Y3pMN3g3YXRxelJ5X2NoT3cxeW80RjJSdTduRXJPanZuMDQyeThjQnRDTDJlbzRZSnFqa3JhYmtobFFWcDFDU09lMEI1Zno0QVZaZXZZbG5VcktLbzBiZDZOVE5yZHhMY1dTNXFyaHFBZW9QTTnSAaIBQVVfeXFMUF9CSUpvY3dfemZBNnNKTGlUS21ZbEhIeFc4QURxeFZRNTladWlfOGw4QjgwV3A3NHBfNWxmcVlSdnNoUjJVUmNyY2xhZDdBNjJGb3h1bEJhTFVJX3g5c0hOdFljc2hWVXdHUldOSXE1b1BJMmh3UE1jcWtoX0stWGRsUVRiMFVjZkV4eDV0V2JyVE1DWG9ld2F3UTlqM2dJT3hn?oc=5",
-      "source": "STAT Times",
-      "company": "STAT Times",
+      "source": "The STAT Trade Times",
+      "company": "The STAT Trade Times",
       "published": "2026-01-28T08:00:00+00:00",
       "value_streams": [
         "PLAN"
@@ -6279,32 +6304,6 @@
       "source": "Frontiers",
       "company": "Frontiers",
       "published": "2026-01-26T16:34:03+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Supply chain technology"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "bdfe23b0245419b4afd7b42cfb7886e1641835cf",
-      "title": "Baxter Planning Appoints Anton Chilton as Chief Executive Officer - citybiz",
-      "summary": "Baxter Planning Appoints Anton Chilton as Chief Executive Officer &nbsp;&nbsp; citybiz",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUtIaHdrcTA0a083TDRsOWJHYVlOeE5PS1daV2ttaWlDWTkzcmZTd0UxaWVRTWZ4LUJ3bm0xV0lxdTNucmZRZE10NHQ0eDhpM3E5VElIUUF2NUdsdWVBcXBpc2hQdUhyMW5BREczSllFeXlvTnN1YzJqSWdmQWUwUVBiNjlMRzRuLW9zaVMzQTA3Qi1KVjM3akxEcWlIcXhPSlFzT2wwMA?oc=5",
-      "source": "citybiz",
-      "company": "citybiz",
-      "published": "2026-01-21T08:00:00+00:00",
       "value_streams": [
         "PLAN"
       ],
@@ -6559,6 +6558,37 @@
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
     },
     {
+      "id": "9881e9ce8b17bab85235afcdf744dfaa0c8fca10",
+      "title": "Clinical Trial Supplies Company Evaluation Report 2025: Market Led by Thermo Fisher Scientific, Sharp Services, and Parexel Through End-to-End Capabilities Span Packaging, Logistics, Trial Management - ResearchAndMarkets.com - Business Wire",
+      "summary": "Clinical Trial Supplies Company Evaluation Report 2025: Market Led by Thermo Fisher Scientific, Sharp Services, and Parexel Through End-to-End Capabilities Span Packaging, Logistics, Trial Management - ResearchAndMarkets.com &nbsp;&nbsp; Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQM3NFX1RJSFBzNjkwbHV4WDN6VVJ5Ti1VT3V4TldoMDA2WVppbTJGU1ZSTEZqUzZlaGg3VHUwQ2pnc2pmaGpBODkzTXRvZjJnM3V4UklQM2Y0UUhxaXZGWHRqLXNHQ2VGOUxJZUFuUndsRmljZGJSVHk3VXlXUjhWTFZmUE1QZGtabGNGdEZfZ01zeGtMTmF3QkhNckJHWFRpMWwzYlZvSWZVZjVhYTZCRU8teFA2anhTUl9fVHhqelFnRmlQVElWdlk0Ujd0Z1ZPNmJvM0pSTVBvX2dXRkRIU3lhR09oUDBuYng1S1pjVmkzRnZ0aUg3WTdNTVdyRlU2akdnVlF3Ty1XYUNwYUhvM0x3YkxXemk5N0t5Vi1LUlEyNEx4dVJ6dGVLSzh1M1hZbnNXNnloRm5idHVaY05PYkhMRDJtOE5KMFpSZTlEc3NfNTE1WnBCZDY2V0R6U0JvQ0FZbHI2dnNCd3FoVjBzdzJrdlNBQjVzUXh2TXZPN0JSbFRrNkdXVU9zMmQ?oc=5",
+      "source": "Business Wire",
+      "company": "Business Wire",
+      "published": "2026-01-05T08:00:00+00:00",
+      "value_streams": [
+        "MAKE",
+        "DELIVER"
+      ],
+      "technologies": [
+        "Supply chain technology"
+      ],
+      "clinical_application": "Potential clinical supply chain relevance: production scheduling, batch execution, packaging, labelling and quality release, depot inventory, shipment risk and clinical site replenishment. Assess whether the reported capability could improve continuity of supply to clinical studies.",
+      "decision_opportunities": [
+        "Manufacturing and release orchestration",
+        "Predictive batch and quality intelligence",
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "use_cases": [
+        "Manufacturing and release orchestration",
+        "Predictive batch and quality intelligence",
+        "Predictive site resupply",
+        "Shipment and cold-chain risk"
+      ],
+      "relevance": "Medium",
+      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
+    },
+    {
       "id": "4285e4ab480e370b3425093d341097136e29e171",
       "title": "FORVIA's Zvonimir Zaja on digital twins to manage demand - Automotive Logistics",
       "summary": "FORVIA's Zvonimir Zaja on digital twins to manage demand &nbsp;&nbsp; Automotive Logistics",
@@ -6611,32 +6641,6 @@
         "Inventory and expiry optimisation",
         "Supplier and material risk prediction",
         "Sourcing and capacity optimisation"
-      ],
-      "relevance": "Emerging",
-      "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
-    },
-    {
-      "id": "782d537050fa00c263ba0f129a99da452a8347ba",
-      "title": "AI in Supply Chain Management - Oracle NetSuite",
-      "summary": "AI in Supply Chain Management &nbsp;&nbsp; Oracle NetSuite",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQlRsZVkxZTBmam9nNHU4Z0lQakZZYUlJTGxYZHAxaC0yNkJ1RWJaQXF0RVFtTDlYUkxEbkZsUS1TUk1SYm1uLWtzeVhtNFBwdTJxQzFpOUNUaFE2dnpPQVVndmlqTlVoUlhsNkNzcW5SRzVSNXEtVkNRcHFFYk85TkV4ejlDV3BTRVBnQ0dQOA?oc=5",
-      "source": "Oracle NetSuite",
-      "company": "Oracle",
-      "published": "2025-12-09T08:00:00+00:00",
-      "value_streams": [
-        "PLAN"
-      ],
-      "technologies": [
-        "Artificial intelligence"
-      ],
-      "clinical_application": "Potential clinical supply chain relevance: study demand, inventory positioning and supply scenario planning. Assess whether the reported capability could improve continuity of supply to clinical studies.",
-      "decision_opportunities": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
-      ],
-      "use_cases": [
-        "Study demand sensing",
-        "Inventory and expiry optimisation"
       ],
       "relevance": "Emerging",
       "evidence_status": "External news or announcement. Confirm whether the capability is a concept, pilot or operational deployment from the original source before using it as evidence of proven outcomes."
